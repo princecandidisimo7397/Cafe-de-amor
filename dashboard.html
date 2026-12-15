@@ -1,0 +1,370 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Cafe De Amor</title>
+
+    <style>
+        body {
+            background-color: #FFF3E0;
+            color: #3E2618;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        header, footer {
+            background-color: #FFF3E0;
+        }
+
+        h1, h2 {
+            color: #5C3A21;
+        }
+
+        nav table, footer table {
+            background-color: #5C3A21;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav td {
+            padding: 10px;
+        }
+
+        nav td:hover, button:hover {
+            background-color: #A0522D;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #A0522D;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 8px;
+        }
+
+        input {
+            padding: 7px;
+            border: 1px solid #A0522D;
+            margin: 5px 0;
+        }
+
+        button {
+            background-color: #A0522D;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+
+        .content-table {
+            width: 100%;
+        }
+
+        .logo {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .side-image {
+            width: 200px;
+            height: 105px;
+            object-fit: cover;
+        }
+
+        .location-image {
+            width: 100%;
+            max-width: 300px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .featured-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .featured-gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .featured-gallery p {
+            text-align: center;
+            font-weight: bold;
+        }
+
+        footer td {
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                margin: 10px;
+            }
+
+            .content-table,
+            .content-table tbody,
+            .content-table tr,
+            .content-table td {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            .featured-gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            header .content-table tr td {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <table class="content-table">
+            <tr>
+                <td width="20%" align="center">
+                    <img src="./coffee.png"
+                         alt="Cafe De Amor Logo"
+                         class="logo">
+                </td>
+
+                <td width="50%">
+                    <h1>Cafe De Amor</h1>
+                    <p>❤️ Brewed with Love ❤️</p>
+                </td>
+
+                <td width="30%" align="center">
+                    <form>
+                        <input type="text" placeholder="Order here...">
+                        <button type="submit">Order</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <hr>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <table border="1" width="100%">
+            <tr align="center">
+                <td><a href="#">Home</a></td>
+                <td><a href="menu2.html">Menu</a></td>
+                <td><a href="about2.html">About</a></td>
+                <td><a href="gallery2.html">Gallery</a></td>
+                <td><a href="contact.html">Contact</a></td>
+            </tr>
+        </table>
+    </nav>
+
+    <br>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <table class="content-table">
+            <tr>
+
+                <!-- LEFT CONTENT -->
+                <td width="60%" valign="top">
+
+                    <!-- WELCOME -->
+                    <table border="1" width="100%">
+                        <tr>
+                            <td>
+                                <h2>Welcome to Cafe De Amor!</h2>
+                                <p>
+                                    Experience premium coffee, refreshing beverages,
+                                    and delightful snacks. Come enjoy the cup you love.
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <br>
+
+                    <!-- MENU -->
+                    <table border="1" width="100%">
+                        <tr>
+                            <th colspan="3">Our Menu</th>
+                        </tr>
+
+                        <tr>
+                            <th>Drink / Food</th>
+                            <th>Price</th>
+                            <th>Description</th>
+                        </tr>
+
+                        <tr><td>Espresso</td><td>₱80</td><td>Strong and rich</td></tr>
+                        <tr><td>Latte</td><td>₱100</td><td>Smooth and creamy</td></tr>
+                        <tr><td>Cappuccino</td><td>₱100</td><td>Foamy and bold</td></tr>
+                        <tr><td>Caramel Macchiato</td><td>₱120</td><td>Sweet and creamy</td></tr>
+                        <tr><td>Chocolate Frappe</td><td>₱130</td><td>Cold and chocolatey</td></tr>
+                        <tr><td>Strawberry Milkshake</td><td>₱120</td><td>Sweet and fruity</td></tr>
+                        <tr><td>Cheesecake</td><td>₱110</td><td>Creamy and delicious</td></tr>
+                        <tr><td>Chocolate Cake</td><td>₱100</td><td>Rich and chocolatey</td></tr>
+                        <tr><td>Cookies</td><td>₱60</td><td>Crispy and sweet</td></tr>
+                        <tr><td>Iced Coffee</td><td>₱90</td><td>Cool and refreshing</td></tr>
+                    </table>
+
+                    <br>
+
+                    <!-- FEATURED PRODUCTS -->
+                    <h2 align="center">Our Featured Products</h2>
+
+                    <div class="featured-gallery">
+
+                        <div>
+                            <img src="./cappuccino.jpg" alt="Cappuccino">
+                            <p>Cappuccino</p>
+                        </div>
+
+                        <div>
+                            <img src="./icedcoffee.jpg" alt="Iced Coffee">
+                            <p>Iced Coffee</p>
+                        </div>
+
+                        <div>
+                            <img src="./milkshake.jpg" alt="Milkshake">
+                            <p>Milkshake</p>
+                        </div>
+
+                        <div>
+                            <img src="./cheesecake.jpg" alt="Cheesecake">
+                            <p>Cheesecake</p>
+                        </div>
+
+                        <div>
+                            <img src="./chocolate.jpg" alt="Chocolate Cake">
+                            <p>Chocolate Cake</p>
+                        </div>
+
+                        <div>
+                            <img src="./cake.jpg" alt="Cake">
+                            <p>Cake</p>
+                        </div>
+
+                    </div>
+
+                </td>
+
+                <!-- RIGHT SIDEBAR -->
+                <td width="35%" valign="top">
+
+                    <aside>
+
+                        <!-- QUICK LINKS -->
+                        <table border="1" width="100%">
+                            <tr>
+                                <td>
+                                    <h2 align="center">Quick Links</h2>
+
+                                    <div style="display:flex; align-items:center; justify-content:center; gap:10px;">
+
+                                        <ul>
+                                            <li><a href="menu2.html">Our Menu</a></li>
+                                            <li><a href="#">Promo</a></li>
+                                            <li><a href="#">Best Sellers</a></li>
+                                            <li><a href="#location">Location</a></li>
+                                        </ul>
+
+                                        <img src="./gallery11.jpg"
+                                             alt="Cafe De Amor Store"
+                                             class="side-image">
+
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <br>
+
+                        <!-- SUBSCRIBE -->
+                        <table border="1" width="100%">
+                            <tr>
+                                <td>
+                                    <h2 align="center">Subscribe</h2>
+
+                                    <form>
+                                        <label for="name">Name:</label><br>
+                                        <input type="text"
+                                               id="name"
+                                               name="name"><br><br>
+
+                                        <label for="email">Email:</label><br>
+                                        <input type="email"
+                                               id="email"
+                                               name="email"><br><br>
+
+                                        <p align="center">
+                                            <button type="submit">Submit</button>
+                                        </p>
+                                    </form>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <br>
+
+                        <!-- LOCATION -->
+                        <table border="1" width="100%" id="location">
+                            <tr>
+                                <td align="center">
+                                    <h2>Our Location</h2>
+
+                                    <img src="./location.jpg"
+                                         alt="Cafe De Amor Location Map"
+                                         class="location-image">
+
+                                    <p>Visit Cafe De Amor!</p>
+                                </td>
+                            </tr>
+                        </table>
+
+                    </aside>
+
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <br>
+
+    <!-- FOOTER -->
+    <footer>
+        <table border="1" width="100%">
+            <tr>
+                <td>2026 Cafe De Amor</td>
+                <td>All rights reserved</td>
+                <td>Follow us: @CafeDeAmor</td>
+            </tr>
+        </table>
+    </footer>
+
+</body>
+</html>
